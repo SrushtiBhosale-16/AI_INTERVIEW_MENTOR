@@ -81,7 +81,7 @@ const getApiBaseUrl = () => {
   if (typeof process !== 'undefined' && process.env && process.env.REACT_APP_API_URL) {
     return process.env.REACT_APP_API_URL;
   }
-  return 'http://localhost:5000/api';
+  return 'http://54.66.227.146:5000/api';
 };
 
 const API_BASE_URL = getApiBaseUrl();

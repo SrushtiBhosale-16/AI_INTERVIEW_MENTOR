@@ -52,7 +52,7 @@ const JobSearch = () => {
 
   const fetchSuggestions = async () => {
     try {
-      const res = await fetch('http://localhost:5000/api/jobs/suggestions');
+      const res = await fetch('http://54.66.227.146:5000/api/jobs/suggestions');
       if (res.ok) {
         const data = await res.json();
         setSuggestions(data);
@@ -89,7 +89,7 @@ const JobSearch = () => {
     setSearchSummary(null);
 
     try {
-      const url = `http://localhost:5000/api/jobs?skills=${encodeURIComponent(skills.trim())}&location=${encodeURIComponent(location.trim())}`;
+      const url = `http://54.66.227.146:5000/api/jobs?skills=${encodeURIComponent(skills.trim())}&location=${encodeURIComponent(location.trim())}`;
       console.log('Fetching URL:', url);
       
       const res = await fetch(url, {

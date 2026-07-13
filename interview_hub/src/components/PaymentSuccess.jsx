@@ -22,7 +22,7 @@
 //     const verifyPayment = async () => {
 //       try {
 //         const token = localStorage.getItem('token');
-//         const res = await axios.post('http://localhost:5000/api/payment/verify', {
+//         const res = await axios.post('http://54.66.227.146:5000/api/payment/verify', {
 //           txnid,
 //           status: 'success'
 //         }, {
@@ -108,7 +108,7 @@ const PaymentSuccess = () => {
         const token = localStorage.getItem('token');
         
         // Verify payment
-        const res = await axios.post('http://localhost:5000/api/payment/verify', {
+        const res = await axios.post('http://54.66.227.146:5000/api/payment/verify', {
           txnid,
           status: 'success'
         }, {
@@ -117,7 +117,7 @@ const PaymentSuccess = () => {
         
         if (res.data.success) {
           // 🔥 Refresh user data to get updated membership
-          const profileRes = await axios.get('http://localhost:5000/api/auth/profile', {
+          const profileRes = await axios.get('http://54.66.227.146:5000/api/auth/profile', {
             headers: { Authorization: `Bearer ${token}` }
           });
           
@@ -126,7 +126,7 @@ const PaymentSuccess = () => {
           localStorage.setItem('user', JSON.stringify(updatedUser));
           
           // Also refresh subscription status
-          const subscriptionRes = await axios.post('http://localhost:5000/api/payment/refresh-membership', {}, {
+          const subscriptionRes = await axios.post('http://54.66.227.146:5000/api/payment/refresh-membership', {}, {
             headers: { Authorization: `Bearer ${token}` }
           });
           

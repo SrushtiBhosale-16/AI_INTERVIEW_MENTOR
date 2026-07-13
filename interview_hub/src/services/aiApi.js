@@ -1,5 +1,5 @@
 // aiApi.js
-const API_BASE = "http://localhost:8000";
+const API_BASE = "http://54.66.227.146:8000";
 
 /**
  * Generate a set of initial questions (used in batch mode, but kept for compatibility)

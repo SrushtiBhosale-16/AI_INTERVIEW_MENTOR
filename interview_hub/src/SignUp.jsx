@@ -36,7 +36,7 @@
         
 //         // Fetch user profile
 //         try {
-//           const response = await fetch('http://localhost:5000/api/auth/profile', {
+//           const response = await fetch('http://54.66.227.146:5000/api/auth/profile', {
 //             headers: { 'Authorization': `Bearer ${token}` }
 //           });
 //           const data = await response.json();
@@ -611,7 +611,7 @@ const SignUp = () => {
         
         // Fetch user profile
         try {
-          const response = await fetch('http://localhost:5000/api/auth/profile', {
+          const response = await fetch('http://54.66.227.146:5000/api/auth/profile', {
             headers: { 'Authorization': `Bearer ${token}` }
           });
           const data = await response.json();

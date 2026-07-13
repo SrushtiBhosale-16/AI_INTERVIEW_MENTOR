@@ -76,7 +76,7 @@
 //     setServerError('');
 
 //     try {
-//       const response = await fetch('http://localhost:5000/api/feedback', {
+//       const response = await fetch('http://54.66.227.146:5000/api/feedback', {
 //         method: 'POST',
 //         headers: {
 //           'Content-Type': 'application/json',
@@ -650,7 +650,7 @@ const Feedback = () => {
     setServerError('');
 
     try {
-      const response = await fetch('http://localhost:5000/api/feedback', {
+      const response = await fetch('http://54.66.227.146:5000/api/feedback', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

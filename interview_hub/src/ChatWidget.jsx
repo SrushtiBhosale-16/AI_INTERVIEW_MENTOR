@@ -3,7 +3,7 @@ import React, { useState, useContext } from 'react';
 import axios from 'axios';
 import { useTheme } from './ThemeContext'; // Adjust path as needed
 
-const API_URL = 'http://localhost:5000/api/chat';
+const API_URL = 'http://54.66.227.146:5000/api/chat';
 
 const ChatWidget = () => {
   const [isOpen, setIsOpen] = useState(false);

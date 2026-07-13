@@ -28,7 +28,7 @@ const ResetPassword = () => {
     }
     
     try {
-      const response = await axios.get(`http://localhost:5000/api/auth/verify-reset-token/${token}`);
+      const response = await axios.get(`http://54.66.227.146:5000/api/auth/verify-reset-token/${token}`);
       
       if (response.data.success) {
         setValidToken(true);
@@ -66,7 +66,7 @@ const ResetPassword = () => {
     setMessage('');
     
     try {
-      const response = await axios.post('http://localhost:5000/api/auth/reset-password', {
+      const response = await axios.post('http://54.66.227.146:5000/api/auth/reset-password', {
         token,
         newPassword: password
       });

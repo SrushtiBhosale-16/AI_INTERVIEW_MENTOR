@@ -23,7 +23,7 @@ const ForgotPassword = () => {
     setMessage('');
     
     try {
-      const response = await axios.post('http://localhost:5000/api/auth/forgot-password', { email });
+      const response = await axios.post('http://54.66.227.146:5000/api/auth/forgot-password', { email });
       
       if (response.data.success) {
         setSubmitted(true);

@@ -261,7 +261,7 @@
 //   const evaluateCurrentAnswer = async (questionText, answerText) => {
 //     try {
 //       const userId = localStorage.getItem("userId") || "guest";
-//       const response = await fetch("http://localhost:8000/evaluate", {
+//       const response = await fetch("http://54.66.227.146:8000/evaluate", {
 //         method: "POST",
 //         headers: { "Content-Type": "application/json" },
 //         body: JSON.stringify({
@@ -467,7 +467,7 @@
 //         totalQuestionsAnswered: allAnswers.filter(a => a).length,
 //       };
 
-//       await fetch("http://localhost:5000/api/interview/save-resume-session", {
+//       await fetch("http://54.66.227.146:5000/api/interview/save-resume-session", {
 //         method: "POST",
 //         headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
 //         body: JSON.stringify(payload),
@@ -503,7 +503,7 @@
 //       const formData = new FormData();
 //       formData.append("audio", audioBlob, "answer.webm");
 //       try {
-//         const response = await fetch("http://127.0.0.1:8000/stt", {
+//         const response = await fetch("http://54.66.227.146:8000/stt", {
 //           method: "POST",
 //           body: formData,
 //         });
@@ -1122,7 +1122,7 @@ const ResumeInterview = () => {
   const evaluateCurrentAnswer = async (questionText, answerText) => {
     try {
       const userId = localStorage.getItem("userId") || "guest";
-      const response = await fetch("http://localhost:8000/evaluate", {
+      const response = await fetch("http://54.66.227.146:8000/evaluate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -1329,7 +1329,7 @@ const ResumeInterview = () => {
         totalQuestionsAnswered: allAnswers.filter(a => a).length,
       };
 
-      await fetch("http://localhost:5000/api/interview/save-resume-session", {
+      await fetch("http://54.66.227.146:5000/api/interview/save-resume-session", {
         method: "POST",
         headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
         body: JSON.stringify(payload),
@@ -1365,7 +1365,7 @@ const ResumeInterview = () => {
       const formData = new FormData();
       formData.append("audio", audioBlob, "answer.webm");
       try {
-        const response = await fetch("http://127.0.0.1:8000/stt", {
+        const response = await fetch("http://54.66.227.146:8000/stt", {
           method: "POST",
           body: formData,
         });

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef, useMemo } from "react";
 import debounce from 'lodash/debounce';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://54.66.227.146:5000/api';
 
 const Resources = () => {
   const [resources, setResources] = useState([]);

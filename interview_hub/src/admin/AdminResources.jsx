@@ -6,7 +6,7 @@ import BackButton from '../components/BackButton';
 import AccessDenied from './AccessDenied';
 import io from 'socket.io-client';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://54.66.227.146:5000/api';
 
 const AdminResources = () => {
   const navigate = useNavigate();
@@ -129,7 +129,7 @@ const AdminResources = () => {
   useEffect(() => {
     if (!token) return;
 
-    socketRef.current = io('http://localhost:5000', {
+    socketRef.current = io('http://54.66.227.146:5000', {
       auth: { token }
     });
 

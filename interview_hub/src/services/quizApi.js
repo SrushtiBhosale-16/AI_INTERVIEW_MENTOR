@@ -6,7 +6,7 @@ const API_TOKEN = 'DUDOGxElPezSjh1pr1AgsW4zWrX8Hm5RowRntx1H';
 const BASE_URL = 'https://quizapi.io/api/v1';
 
 // Backend API URL
-const BACKEND_API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const BACKEND_API_URL = import.meta.env.VITE_API_URL || 'http://54.66.227.146:5000/api';
 
 const quizApi = axios.create({
   baseURL: BASE_URL,

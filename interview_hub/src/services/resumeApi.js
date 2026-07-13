@@ -1,4 +1,4 @@
-// const API_BASE_URL = "http://localhost:5000/api";
+// const API_BASE_URL = "http://54.66.227.146:5000/api";
 
 // export const uploadResume = async (file) => {
 //   const formData = new FormData();
@@ -43,8 +43,8 @@
 // };
 
 
-const API_BASE_URL = "http://localhost:5000/api";
-const AI_BACKEND_URL = "http://localhost:8000";  // Add this
+const API_BASE_URL = "http://54.66.227.146:5000/api";
+const AI_BACKEND_URL = "http://54.66.227.146:8000";  // Add this
 
 export const uploadResume = async (file) => {
   const formData = new FormData();

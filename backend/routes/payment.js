@@ -65,7 +65,7 @@ router.post('/create', authenticateUser, async (req, res) => {
     });
 
     // Use backend URLs for PayU callbacks (not frontend directly)
-    const BACKEND_URL = process.env.BACKEND_URL || 'http://localhost:5000';
+   const BACKEND_URL = process.env.BACKEND_URL || 'http://54.66.227.146';
     
     console.log('✅ Payment created:', { txnid, amount, plan: plan.name });
 
@@ -99,7 +99,7 @@ router.post('/payu-success', async (req, res) => {
     
     if (!subscription) {
       console.log('❌ Transaction not found:', txnid);
-      return res.redirect(`${process.env.FRONTEND_URL || 'http://localhost:5173'}/payment-failure?error=Transaction not found`);
+      return res.redirect(`${process.env.FRONTEND_URL || 'http://54.66.227.146'}/payment-failure?error=Transaction not found`);
     }
     
     if (status === 'success' || unmappedstatus === 'success') {
@@ -138,7 +138,7 @@ router.post('/payu-success', async (req, res) => {
       console.log(`✅ Payment successful: ${subscription.userId} - ${subscription.plan} plan expires on ${expiryDate.toDateString()}`);
       
       // Redirect to frontend success page with GET parameters
-      const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+      const frontendUrl = process.env.FRONTEND_URL || 'http://54.66.227.146';
       return res.redirect(`${frontendUrl}/payment-success?txnid=${txnid}&status=success&plan=${subscription.plan}`);
     } else {
       subscription.status = 'failed';
@@ -147,12 +147,12 @@ router.post('/payu-success', async (req, res) => {
       
       console.log(`❌ Payment failed: ${txnid} - Status: ${status}`);
       
-      const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+      const frontendUrl = process.env.FRONTEND_URL || 'http://54.66.227.146';
       return res.redirect(`${frontendUrl}/payment-failure?txnid=${txnid}&error=Payment failed with status: ${status}`);
     }
   } catch (err) {
     console.error('Success webhook error:', err);
-    const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+    const frontendUrl = process.env.FRONTEND_URL || 'http://54.66.227.146';
     res.redirect(`${frontendUrl}/payment-failure?error=Verification failed: ${err.message}`);
   }
 });
@@ -178,12 +178,12 @@ router.post('/payu-failure', async (req, res) => {
     }
     
     // Redirect to frontend failure page
-    const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+    const frontendUrl = process.env.FRONTEND_URL || 'http://54.66.227.146';
     const errorMsg = error_Message || error || 'Payment failed';
     res.redirect(`${frontendUrl}/payment-failure?txnid=${txnid || ''}&error=${encodeURIComponent(errorMsg)}`);
   } catch (err) {
     console.error('Failure webhook error:', err);
-    const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+    const frontendUrl = process.env.FRONTEND_URL || 'http://54.66.227.146';
     res.redirect(`${frontendUrl}/payment-failure?error=${encodeURIComponent(err.message)}`);
   }
 });

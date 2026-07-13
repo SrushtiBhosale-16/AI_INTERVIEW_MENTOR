@@ -223,7 +223,7 @@
 // router.get('/google/callback',
 //   passport.authenticate('google', {
 //     session: false,
-//     failureRedirect: `${process.env.FRONTEND_URL || 'http://localhost:5173'}/login?error=google_auth_failed`
+//     failureRedirect: `${process.env.FRONTEND_URL || 'http://54.66.227.146'}/login?error=google_auth_failed`
 //   }),
 //   (req, res) => {
 //     try {
@@ -244,12 +244,12 @@
 //         authType: req.user.authType
 //       }));
 
-//       const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+//       const frontendUrl = process.env.FRONTEND_URL || 'http://54.66.227.146';
 //       res.redirect(`${frontendUrl}/auth/google-callback?token=${token}&user=${userData}`);
       
 //     } catch (error) {
 //       console.error('Google callback error:', error);
-//       res.redirect(`${process.env.FRONTEND_URL || 'http://localhost:5173'}/login?error=google_callback_failed`);
+//       res.redirect(`${process.env.FRONTEND_URL || 'http://54.66.227.146'}/login?error=google_callback_failed`);
 //     }
 //   }
 // );
@@ -337,7 +337,7 @@
 //     user.resetPasswordExpires = resetTokenExpiry;
 //     await user.save();
 
-//     const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:5173';
+//     const FRONTEND_URL = process.env.FRONTEND_URL || 'http://54.66.227.146';
 //     const resetUrl = `${FRONTEND_URL}/reset-password?token=${resetToken}`;
 
 //     // ---------- SEND EMAIL ----------
@@ -695,7 +695,7 @@
 // router.get('/google/callback',
 //   passport.authenticate('google', {
 //     session: false,
-//     failureRedirect: `${process.env.FRONTEND_URL || 'http://localhost:5173'}/login?error=google_auth_failed`
+//     failureRedirect: `${process.env.FRONTEND_URL || 'http://54.66.227.146'}/login?error=google_auth_failed`
 //   }),
 //   (req, res) => {
 //     try {
@@ -716,12 +716,12 @@
 //         authType: req.user.authType
 //       }));
 
-//       const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+//       const frontendUrl = process.env.FRONTEND_URL || 'http://54.66.227.146';
 //       res.redirect(`${frontendUrl}/auth/google-callback?token=${token}&user=${userData}`);
       
 //     } catch (error) {
 //       console.error('Google callback error:', error);
-//       res.redirect(`${process.env.FRONTEND_URL || 'http://localhost:5173'}/login?error=google_callback_failed`);
+//       res.redirect(`${process.env.FRONTEND_URL || 'http://54.66.227.146'}/login?error=google_callback_failed`);
 //     }
 //   }
 // );
@@ -809,7 +809,7 @@
 //     user.resetPasswordExpires = resetTokenExpiry;
 //     await user.save();
 
-//     const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:5173';
+//     const FRONTEND_URL = process.env.FRONTEND_URL || 'http://54.66.227.146';
 //     const resetUrl = `${FRONTEND_URL}/reset-password?token=${resetToken}`;
 
 //     // ---------- SEND EMAIL ----------
@@ -1007,7 +1007,7 @@ const sendVerificationEmail = async (email, token) => {
     return;
   }
 
-  const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:5173';
+  const FRONTEND_URL = process.env.FRONTEND_URL || 'http://54.66.227.146';
   const verificationUrl = `${FRONTEND_URL}/verify-email?token=${token}`;
 
   try {
@@ -1348,7 +1348,7 @@ router.get('/google', (req, res, next) => {
 router.get('/google/callback',
   passport.authenticate('google', {
     session: false,
-    failureRedirect: `${process.env.FRONTEND_URL || 'http://localhost:5173'}/login?error=google_auth_failed`
+    failureRedirect: `${process.env.FRONTEND_URL || 'http://54.66.227.146'}/login?error=google_auth_failed`
   }),
   (req, res) => {
     try {
@@ -1375,12 +1375,12 @@ router.get('/google/callback',
         authType: req.user.authType
       }));
 
-      const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+      const frontendUrl = process.env.FRONTEND_URL || 'http://54.66.227.146';
       res.redirect(`${frontendUrl}/auth/google-callback?token=${token}&user=${userData}`);
       
     } catch (error) {
       console.error('Google callback error:', error);
-      res.redirect(`${process.env.FRONTEND_URL || 'http://localhost:5173'}/login?error=google_callback_failed`);
+      res.redirect(`${process.env.FRONTEND_URL || 'http://54.66.227.146'}/login?error=google_callback_failed`);
     }
   }
 );
@@ -1463,7 +1463,7 @@ router.post('/forgot-password', async (req, res) => {
     user.resetPasswordExpires = resetTokenExpiry;
     await user.save();
 
-    const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:5173';
+    const FRONTEND_URL = process.env.FRONTEND_URL || 'http://54.66.227.146';
     const resetUrl = `${FRONTEND_URL}/reset-password?token=${resetToken}`;
 
     if (nodemailer) {
